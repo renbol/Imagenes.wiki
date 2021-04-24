@@ -4,3 +4,5 @@ Diferencias
 Matriz
 
 ![Practica_04](https://user-images.githubusercontent.com/19308295/115941133-c8a96c80-a469-11eb-8e21-117c1e84bf69.png)
+
+![Matrix Lista Numpy](https://user-images.githubusercontent.com/19308295/115942590-98b19780-a470-11eb-84b0-a6390e928eb3.png)
